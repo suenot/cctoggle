@@ -1,0 +1,9 @@
+# cctoggle runtime state — contains your local MCP server definitions. Never commit.
+cctoggle.state.json
+backups/
+*.bak
+*.cctoggle.tmp
+
+__pycache__/
+*.pyc
+.DS_Store
